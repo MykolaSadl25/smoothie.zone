@@ -1,0 +1,46 @@
+.hero{
+    padding-top: 211px;
+    padding-bottom: 344px;
+    background-image: url(../images/hero-header-bcg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+    &>.container{
+  position: relative;
+}
+
+  &__title{
+    color: #FFF;
+font-family: Ubuntu;
+font-size: 64px;
+font-style: normal;
+font-weight: 500;
+line-height: normal;
+  }
+
+  &__text{
+    color: #FFF;
+font-family: Poppins;
+font-size: 18px;
+font-style: normal;
+font-weight: 400;
+line-height: 24px; /* 133.333% */
+width: 679px;
+margin-top: 25px;
+margin-bottom: 55px;
+  }
+
+  &__btn{
+    color: #FFF;
+font-family: Poppins;
+font-size: 18px;
+font-style: normal;
+font-weight: 400;
+line-height: 24px; /* 133.333% */
+border-radius: 50px;
+background: #397DC6;
+padding: 7px 59px 16px 59px;
+border: none;
+  }
+}

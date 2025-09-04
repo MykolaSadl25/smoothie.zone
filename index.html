@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="icon" type="image/svg+xml" href="./public/favicon.svg" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smoothie Zone</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css"
+      integrity="sha512-q6WgHqiHlKyOqslT/lgBgodhd03Wp4BEqKeW6nNtlOY4quzyG3VoQKFrieaCeSnuVseNKRGpGeDU3qPmabCANg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <link rel="stylesheet" href="./style/main.min.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container header__box">
+        <a href="./index.html" class="header__index">
+          <svg class="header__logo">
+            <use href="./images/symbol-defs.svg#icon-logo"></use>
+          </svg>
+        </a>
+        <ul class="header__list">
+          <li class="header__item">
+            <a href="#" class="header__link">About</a>
+          </li>
+          <li class="header__item">
+            <a href="#" class="header__link">Smoothies</a>
+          </li>
+          <li class="header__item">
+            <a href="#" class="header__link">Contact</a>
+          </li>
+        </ul>
+        <div class="header__wrap">
+          <ul class="header__items">
+            <li class="header__elem">
+              <svg class="header__icon">
+                <use href="./images/symbol-defs.svg#icon-search"></use>
+              </svg>
+            </li>
+            <li class="header__elem">
+              <svg class="header__icon">
+                <use href="./images/symbol-defs.svg#icon-bag"></use>
+              </svg>
+            </li>
+          </ul>
+          <button class="header__profile">
+            <img src="./images/woman.png" alt="woman" class="header__image" />
+          </button>
+        </div>
+      </div>
+    </header>
+    <main class="main">
+      <section class="hero">
+        <div class="container">
+          <h1 class="hero__title">Welcome to our store!</h1>
+          <p class="hero__text">
+            Here we have a range of refreshing and delicious smoothies, made
+            from fresh fruit and juice. Whether you're looking for a
+            protein-packed option or just a sweet snack, we've got something for
+            everyone.
+          </p>
+          <button class="hero__btn">Let Start</button>
+        </div>
+      </section>
+      <section class="best">
+        <div class="container best__box">
+          <div class="best__img">
+            <img
+              src="./images/restaurant.webp"
+              alt="restaurant"
+              class="best__image"
+              loading="lazy"
+            />
+            <div class="best__position">
+              <ul class="best__list">
+                <li class="best__item">
+                  <h2 class="best__heading">2022</h2>
+                  <p class="best__subheading">open In</p>
+                </li>
+                <li class="best__item">
+                  <h2 class="best__heading">8900+</h2>
+                  <p class="best__subheading">Our sales</p>
+                </li>
+                <li class="best__item">
+                  <h2 class="best__heading">50+</h2>
+                  <p class="best__subheading">employees</p>
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="best__description">
+            <h2 class="best__title">We are the best new store 2022</h2>
+            <p class="best__text">
+              Delicious, energizing and healthy smoothies - that's what you can
+              expect from our store! Our selection includes delicious
+              ingredients and unique combinations that you won't find anywhere
+              else. We only use the freshest, locally-sourced ingredients, so
+              you can always trust the quality of your smoothie. Join us in our
+              store and enjoy a refreshing boost of energy!
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer"></footer>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+  </body>
+</html>
