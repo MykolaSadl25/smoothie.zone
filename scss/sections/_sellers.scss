@@ -1,0 +1,122 @@
+.sellers {
+  padding-top: 127px;
+  padding-bottom: 127px;
+  background-color: #ff945f;
+
+  &__wrapping {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  &__title {
+    color: #fff;
+    font-family: Ubuntu;
+    font-size: 50px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    text-transform: capitalize;
+    width: 278px;
+    margin-bottom: 59px;
+  }
+
+  &__text {
+    color: #fff;
+    font-family: Poppins;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    width: 496px;
+    margin-bottom: 58px;
+  }
+
+  &__btn {
+    color: #fff;
+    text-align: center;
+    font-family: Poppins;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    border-radius: 50px;
+    border: none;
+    background: #397dc6;
+    padding: 9px 53px;
+  }
+
+  &__item {
+    display: flex;
+    border-radius: 30px;
+    background: #fff;
+    padding: 13px 15px 59px 18px;
+  }
+
+  &__heart {
+    width: 33px;
+    height: 33px;
+    fill: #ff945f;
+  }
+  &__img {
+    width: 214px;
+    height: 376px;
+    border-radius: 30px;
+  }
+
+  &__wrapps {
+    flex-direction: column;
+  }
+
+  &__heading {
+    color: #ff945f;
+    font-family: Ubuntu;
+    font-size: 22px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    text-transform: capitalize;
+    width: 304px;
+    margin-bottom: 44px;
+  }
+
+  &__subtext {
+    color: #888;
+    font-family: Poppins;
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    text-transform: capitalize;
+    width: 274px;
+  }
+
+  &__boxes {
+    display: flex;
+    flex-direction: row;
+    margin-top: 37px;
+    justify-content: space-between;
+  }
+
+  &__price {
+    color: #ff945f;
+    font-family: Poppins;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    text-transform: capitalize;
+  }
+
+  &__button {
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    background: #397dc6;
+  }
+
+  &__plus {
+    width: 13px;
+    height: 13.963px;
+    fill: #fff;
+  }
+}
