@@ -1,0 +1,108 @@
+.menu {
+  padding-top: 127px;
+  padding-bottom: 174px;
+  background-color: #ff945f;
+
+  &__title {
+    font-family: "Ubuntu";
+    font-weight: 500;
+    font-size: 50px;
+    text-transform: capitalize;
+    color: #fff;
+    margin-bottom: 59px;
+  }
+
+  &__list {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 113px;
+  }
+
+
+  &__btn {
+    font-family: "Ubuntu";
+    font-weight: 500;
+    font-size: 20px;
+    text-transform: capitalize;
+    color: #ff945f;
+    border-radius: 30px;
+    background-color: #fff;
+    border: none;
+    padding: 14px 88px;
+    &:hover {
+      color: #fff;
+      background-color: #397dc6;
+    }
+  }
+
+  &__items{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+  }
+  
+  &__elem{
+    display: flex;
+    padding: 39px 21px;
+    background-color: #ffffff;
+    border-radius: 30px;
+  }
+
+  &__wrapping{
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__img {
+   width: 214px;
+height: 347px;
+  }
+
+  
+
+  &__heading {
+    font-family: "Ubuntu";
+    font-weight: 700;
+    font-size: 22px;
+    text-transform: capitalize;
+    color: #ff945f;
+    margin-bottom: 44px;
+    
+  }
+
+  &__text {
+    font-family: "Poppins";
+    font-weight: 400;
+    font-size: 15px;
+    color: #888;
+    width: 254px;
+    height: 92px;
+    margin-bottom: 130px;
+  }
+
+  &__box{
+    display: flex;
+    justify-content: space-between;
+  }
+
+  &__price {
+    font-family: "Poppins";
+    font-weight: 400;
+    font-size: 15px;
+    color: #ff945f;
+  }
+
+  &__plus{
+    background-color: #397dc6;
+    border-radius: 5px;
+    width: 33px;
+    height: 31px;
+    border: none;
+  }
+
+  &__icon {
+    height: 13px;
+    width: 13px;
+    fill: #fff;
+  }
+}
