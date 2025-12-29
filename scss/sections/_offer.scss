@@ -1,0 +1,79 @@
+.offer{
+    background-color: #FF945F;
+    padding-top: 127px;
+    padding-bottom: 127px;
+
+    &__box{
+        display: flex;
+        justify-content: space-between;
+    }
+
+    &__title{
+        font-family: "Ubuntu";
+font-weight: 500;
+font-size: 50px;
+text-transform: capitalize;
+color: #fff;
+width: 455px;
+margin-bottom: 58px;
+    }
+
+    &__desc{
+        font-family: "Poppins";
+font-weight: 500;
+font-size: 20px;
+text-transform: capitalize;
+color: #fff;
+width: 416px;
+    }
+
+    &__list{
+        display: flex;
+        flex-direction: row;
+        gap: 50px;
+        margin-top: 63px;
+        margin-bottom: 63px;
+    }
+
+    &__item{
+        width: 106px;
+height: 106px;
+background: #fff;
+display: flex;
+flex-direction: column;
+align-items: center;
+    }
+
+    &__number{
+        font-family: "Poppins";
+font-weight: 500;
+font-size: 54px;
+text-transform: capitalize;
+color: #397dc6;
+    }
+
+    &__time{
+        font-family: "Poppins";
+font-weight: 500;
+font-size: 16px;
+text-transform: capitalize;
+color: #397dc6;
+    }
+
+    &__btn{
+        font-family:"Poppins";
+font-weight: 400;
+font-size: 20px;
+text-align: center;
+color: #fff;
+padding: 9px 53px;
+border: none;
+background-color: #397dc6;
+border-radius: 50px;
+    }
+
+    &__image{
+        width: 550px;
+height: 540px;
+    }
+}

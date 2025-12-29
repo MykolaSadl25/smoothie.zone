@@ -1,0 +1,76 @@
+.reviews{
+    padding-top: 127px;
+    padding-bottom: 126px;
+
+    &__title{
+        font-family: "Ubuntu";
+font-weight: 500;
+font-size: 50px;
+text-transform: capitalize;
+color: #ff945f;
+margin-bottom: 27px;
+    }
+
+    &__text{
+        font-family: "Poppins";
+font-weight: 500;
+font-size: 20px;
+color: #888;
+width: 790px;
+margin-bottom: 90px;
+    }
+
+    &__list{
+        display: flex;
+        gap: 45px;
+        justify-content: center;
+    }
+
+    &__item{
+        border-radius: 30px;
+        background-color: rgba(217, 217, 217, 0.48);
+        padding: 26px 19px 36px 17px;
+        position: relative;
+    }
+
+    
+
+    &__heading{
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    &__image{
+        width: 140px;
+height: 140px;
+border-radius: 100px;
+border: 2px  solid #FF945F;
+position: absolute;
+right: -18px;
+top: -29px;
+    }
+
+    &__name{
+        font-family: "Ubuntu";
+font-weight: 500;
+font-size: 20px;
+color: #ff945f;
+    }
+
+    &__date{
+        font-family: "Poppins";
+font-weight: 500;
+font-size: 15px;
+color: #898989;
+    }
+
+    &__desc{
+        font-family: "Poppins";
+font-weight: 500;
+font-size: 15px;
+color: rgba(0, 0, 0, 0.74);
+margin-top: 66px;
+width: 304px;
+    }
+}

@@ -484,4 +484,203 @@ html {
   height: 13px;
   width: 13px;
   fill: #fff;
+}
+
+.reviews {
+  padding-top: 127px;
+  padding-bottom: 126px;
+}
+.reviews__title {
+  font-family: "Ubuntu";
+  font-weight: 500;
+  font-size: 50px;
+  text-transform: capitalize;
+  color: #ff945f;
+  margin-bottom: 27px;
+}
+.reviews__text {
+  font-family: "Poppins";
+  font-weight: 500;
+  font-size: 20px;
+  color: #888;
+  width: 790px;
+  margin-bottom: 90px;
+}
+.reviews__list {
+  display: flex;
+  gap: 45px;
+  justify-content: center;
+}
+.reviews__item {
+  border-radius: 30px;
+  background-color: rgba(217, 217, 217, 0.48);
+  padding: 26px 19px 36px 17px;
+  position: relative;
+}
+.reviews__heading {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.reviews__image {
+  width: 140px;
+  height: 140px;
+  border-radius: 100px;
+  border: 2px solid #FF945F;
+  position: absolute;
+  right: -18px;
+  top: -29px;
+}
+.reviews__name {
+  font-family: "Ubuntu";
+  font-weight: 500;
+  font-size: 20px;
+  color: #ff945f;
+}
+.reviews__date {
+  font-family: "Poppins";
+  font-weight: 500;
+  font-size: 15px;
+  color: #898989;
+}
+.reviews__desc {
+  font-family: "Poppins";
+  font-weight: 500;
+  font-size: 15px;
+  color: rgba(0, 0, 0, 0.74);
+  margin-top: 66px;
+  width: 304px;
+}
+
+.offer {
+  background-color: #FF945F;
+  padding-top: 127px;
+  padding-bottom: 127px;
+}
+.offer__box {
+  display: flex;
+  justify-content: space-between;
+}
+.offer__title {
+  font-family: "Ubuntu";
+  font-weight: 500;
+  font-size: 50px;
+  text-transform: capitalize;
+  color: #fff;
+  width: 455px;
+  margin-bottom: 58px;
+}
+.offer__desc {
+  font-family: "Poppins";
+  font-weight: 500;
+  font-size: 20px;
+  text-transform: capitalize;
+  color: #fff;
+  width: 416px;
+}
+.offer__list {
+  display: flex;
+  flex-direction: row;
+  gap: 50px;
+  margin-top: 63px;
+  margin-bottom: 63px;
+}
+.offer__item {
+  width: 106px;
+  height: 106px;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.offer__number {
+  font-family: "Poppins";
+  font-weight: 500;
+  font-size: 54px;
+  text-transform: capitalize;
+  color: #397dc6;
+}
+.offer__time {
+  font-family: "Poppins";
+  font-weight: 500;
+  font-size: 16px;
+  text-transform: capitalize;
+  color: #397dc6;
+}
+.offer__btn {
+  font-family: "Poppins";
+  font-weight: 400;
+  font-size: 20px;
+  text-align: center;
+  color: #fff;
+  padding: 9px 53px;
+  border: none;
+  background-color: #397dc6;
+  border-radius: 50px;
+}
+.offer__image {
+  width: 550px;
+  height: 540px;
+}
+
+.contact {
+  padding-top: 127px;
+  padding-bottom: 127px;
+}
+.contact__wrap {
+  display: flex;
+}
+.contact__title {
+  font-family: "Ubuntu";
+  font-weight: 500;
+  font-size: 50px;
+  text-transform: capitalize;
+  color: #ff945f;
+  margin-bottom: 59px;
+}
+.contact__map {
+  width: 500px;
+  height: 500px;
+}
+.contact__list {
+  display: flex;
+  gap: 41px;
+  flex-direction: column;
+  margin-top: 116px;
+  margin-left: 140px;
+}
+.contact__item {
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+.contact__heading {
+  font-family: "Ubuntu";
+  font-weight: 500;
+  font-size: 20px;
+  color: #ff945f;
+}
+.contact__text {
+  font-family: "Poppins";
+  font-weight: 500;
+  font-size: 16px;
+  color: #706f6f;
+}
+.contact__socials {
+  display: flex;
+  flex-direction: row;
+  gap: 23px;
+}
+.contact__link {
+  background-color: #706f6f;
+  padding: 5px;
+  border-radius: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.contact__icon {
+  width: 15px;
+  height: 15px;
+  fill: white;
 }/*# sourceMappingURL=main.css.map */

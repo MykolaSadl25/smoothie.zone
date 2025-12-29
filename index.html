@@ -229,56 +229,197 @@
       <section class="menu">
         <div class="container">
           <h2 class="menu__title">Menu of our smoothies</h2>
-        <ul class="menu__list">
-          <li class="menu__item"><button type="button" class="menu__btn">all</button></li>
-          <li class="menu__item"><button type="button" class="menu__btn">Fruits</button></li>
-          <li class="menu__item"><button type="button" class="menu__btn">Vegetables</button></li>
-        </ul>
-        <ul class="menu__items">
-          <li class="menu__elem">
-            <img class="menu__img" src="./images/menu-strawberry.webp" alt="strawberry banana">
-            <div class="menu__wrapping">
-              <div class="menu__wrap">
-              <h2 class="menu__heading">Strawberry Banana</h2>
-            <p class="menu__text">Blend one banana, one cup of frozen strawberries, half cup of orange juice, and half cup of low-fat yogurt.</p>
+          <ul class="menu__list">
+            <li class="menu__item">
+              <button type="button" class="menu__btn">all</button>
+            </li>
+            <li class="menu__item">
+              <button type="button" class="menu__btn">Fruits</button>
+            </li>
+            <li class="menu__item">
+              <button type="button" class="menu__btn">Vegetables</button>
+            </li>
+          </ul>
+          <ul class="menu__items">
+            <li class="menu__elem">
+              <img
+                class="menu__img"
+                src="./images/menu-strawberry.webp"
+                alt="strawberry banana"
+              />
+              <div class="menu__wrapping">
+                <div class="menu__wrap">
+                  <h2 class="menu__heading">Strawberry Banana</h2>
+                  <p class="menu__text">
+                    Blend one banana, one cup of frozen strawberries, half cup
+                    of orange juice, and half cup of low-fat yogurt.
+                  </p>
+                </div>
+                <div class="menu__box">
+                  <p class="menu__price">Price: 8$</p>
+                  <button class="menu__plus" type="button">
+                    <svg class="menu__icon">
+                      <use href="./images/symbol-defs.svg#icon-plus"></use>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </li>
+            <li class="menu__elem">
+              <img
+                class="menu__img"
+                src="./images/menu-raspberry.webp"
+                alt="raspberry banana"
+              />
+              <div class="menu__wrapping">
+                <div class="menu__wrap">
+                  <h2 class="menu__heading">Raspberry Banana</h2>
+                  <p class="menu__text">
+                    Blend frozen banana, fresh raspberries, natural yogurt and
+                    orange juice.
+                  </p>
+                </div>
+                <div class="menu__box">
+                  <p class="menu__price">Price: 6$</p>
+                  <button class="menu__plus" type="button">
+                    <svg class="menu__icon">
+                      <use href="./images/symbol-defs.svg#icon-plus"></use>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section class="reviews">
+        <div class="container">
+          <h2 class="reviews__title">Reviews of visitors</h2>
+        <p class="reviews__text">
+          People think very highly of us. They appreciate the quality of our
+          products and services, as well as our customer service.
+        </p>
+        <ul class="reviews__list">
+          <li class="reviews__item">
+            <img class="reviews__image" src="./images/edward.webp" alt="Edward Smith" />
+            <div class="reviews__heading">
+              <div class="reviews__name">Edward Smith</div>
+              <p class="reviews__date">07.03.2023</p>
             </div>
-            <div class="menu__box">
-              <p class="menu__price">Price: 8$</p>
-              <button class="menu__plus" type="button">
-                <svg class="menu__icon">
-                <use href="./images/symbol-defs.svg#icon-plus"></use>
-              </svg>
-              </button>
-            </div>
-            </div>
+            <p class="reviews__desc">
+              I visited the Smoothie.zone and I was pleasantly surprised. The
+              staff were helpful and knowledgeable about the different smoothies
+              on offer. The smoothies themselves were really delicious, creamy
+              and perfectly blended. The store was also very clean, with a
+              pleasant atmosphere.
+            </p>
           </li>
-          <li class="menu__elem">
-            <img class="menu__img" src="./images/menu-raspberry.webp" alt="raspberry banana">
-            <div class="menu__wrapping">
-              <div class="menu__wrap">
-              <h2 class="menu__heading">Raspberry Banana</h2>
-            <p class="menu__text">Blend frozen banana, fresh raspberries, natural yogurt and orange juice.</p></div>
-            <div class="menu__box">
-              <p class="menu__price">Price: 6$</p>
-              <button class="menu__plus" type="button">
-                <svg class="menu__icon">
-                <use href="./images/symbol-defs.svg#icon-plus"></use>
-              </svg>
-              </button>
+          <li class="reviews__item">
+            <img class="reviews__image" src="./images/sarah.webp" alt="Sarah Parker" />
+            <div class="reviews__heading">
+              <div class="reviews__name">Sarah Parker</div>
+              <p class="reviews__date">16.01.2023</p>
             </div>
+            <p class="reviews__desc">
+              The smoothies are delicious and made from fresh ingredients. The
+              store also has a wide selection of flavors and add-ons to choose
+              from. The staff was really friendly and helpful, too. Highly
+              recommend for anyone looking for a great smoothie!
+            </p>
+          </li>
+          <li class="reviews__item">
+            <img class="reviews__image" src="./images/victoria.webp" alt="Victoria Bonya" />
+            <div class="reviews__heading">
+              <div class="reviews__name">Victoria Bonya</div>
+              <p class="reviews__date">04.10.2022</p>
             </div>
+            <p class="reviews__desc">
+              The staff are friendly, accommodating, and knowledgeable. Prices
+              are very reasonable, too. I really enjoyed my experience at
+              Smoothies Store and will definitely be going back! I would highly
+              recommend Smoothie.zone for anyone looking for a delicious and
+              refreshing drink.
+            </p>
           </li>
         </ul>
         </div>
       </section>
-      <section class="reviews">
-        <h2 class="reviews__title">Reviews of visitors</h2>
-        <p class="reviews__text">People think very highly of us. They appreciate the quality of our products and services, as well as our customer service.</p>
-        <ul class="reviews__list">
-          <li class="reviews__item"></li>
-          <li class="reviews__item"></li>
-          <li class="reviews__item"></li>
-        </ul>
+      <section class="offer">
+        <div class="container offer__box">
+          <div class="offer__text">
+          <h2 class="offer__title">Special offer of the week </h2>
+          <p class="offer__desc">Get ready to relax and refuel this week with our special offer! Get this offer now and enjoy the deliciousness!</p>
+          <ul class="offer__list">
+            <li class="offer__item">
+              <h2 class="offer__number">03</h2>
+              <p class="offer__time">days</p>
+            </li>
+            <li class="offer__item">
+              <h2 class="offer__number">08</h2>
+              <p class="offer__time">Hours</p>
+            </li>
+            <li class="offer__item">
+              <h2 class="offer__number">09</h2>
+              <p class="offer__time">Minutes</p>
+            </li>
+          </ul>
+          <button type="button" class="offer__btn">See More</button>
+        </div>
+        <div class="offer__img">
+          <img class="offer__image" src="./images/juices.webp" alt="Juices">
+        </div>
+        </div>
+      </section>
+      <section class="contact">
+        <div class="container contact__wrap">
+          <div class="contact__box">
+          <h2 class="contact__title">Contact us</h2>
+          <img src="./images/map.webp" alt="Map" class="contact__map">
+        </div>
+        <div class="contact__details">
+          <ul class="contact__list">
+            <li class="contact__item">
+              <h2 class="contact__heading">Our Address:</h2>
+              <p class="contact__text">10 Newton St, London WC2B 5EN, the UK</p>
+            </li>
+            <li class="contact__item">
+              <h2 class="contact__heading">Our Phones:</h2>
+              <p class="contact__text">+123456789</p>
+              <p class="contact__text">+098765432</p>
+            </li>
+            <li class="contact__item">
+              <h2 class="contact__heading">Our working hours:</h2>
+              <p class="contact__text">We work from 09:00 to 19:00</p>
+            </li>
+            <li class="contact__item">
+              <h2 class="contact__heading">We are on social networks:</h2>
+              <ul class="contact__socials">
+                <li class="contact__elem">
+                  <a href="#" target="_blank" class="contact__link">
+                    <svg class="contact__icon">
+                    <use href="./images/symbol-defs.svg#icon-instagram"></use>
+                  </svg>
+                  </a>
+                </li>
+                <li class="contact__elem">
+                  <a href="#" target="_blank" class="contact__link">
+                    <svg class="contact__icon">
+                    <use href="./images/symbol-defs.svg#icon-facebook"></use>
+                  </svg>
+                  </a>
+                </li>
+                <li class="contact__elem">
+                  <a href="#" target="_blank" class="contact__link">
+                    <svg class="contact__icon">
+                    <use href="./images/symbol-defs.svg#icon-twitter"></use>
+                  </svg>
+                  </a>
+                </li>
+              </ul>
+            </li>
+          </ul>
+        </div>
+        </div>
       </section>
     </main>
     <footer class="footer"></footer>
