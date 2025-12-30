@@ -1,71 +1,77 @@
-.contact{
-    padding-top: 127px;
-    padding-bottom: 127px;
+.contact {
+  padding-top: 127px;
+  padding-bottom: 127px;
 
-    &__wrap{
-        display: flex;
-    }
+  &__wrap {
+    display: flex;
+  }
 
-    &__title{
-        font-family: "Ubuntu";
-font-weight: 500;
-font-size: 50px;
-text-transform: capitalize;
-color: #ff945f;
-margin-bottom: 59px;
-    }
+  &__title {
+    font-family: "Ubuntu";
+    font-weight: 500;
+    font-size: 50px;
+    text-transform: capitalize;
+    color: #ff945f;
+    margin-bottom: 59px;
+  }
 
-    &__map{
-        width: 500px;
-height: 500px;
-    }
+  &__map {
+    width: 500px;
+    height: 500px;
+  }
 
-    &__list{
-        display: flex;
-        gap: 41px;
-        flex-direction: column;
-        margin-top: 116px;
-        margin-left: 140px;
-    }
+  &__list {
+    display: flex;
+    gap: 41px;
+    flex-direction: column;
+    margin-top: 116px;
+    margin-left: 140px;
+  }
 
-    &__item{
-        display: flex;
-        flex-direction: column;
-        gap: 11px;
-    }
+  &__item {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+  }
 
-    &__heading{
-        font-family: "Ubuntu";
-font-weight: 500;
-font-size: 20px;
-color: #ff945f;
-    }
+  &__heading {
+    font-family: "Ubuntu";
+    font-weight: 500;
+    font-size: 20px;
+    color: #ff945f;
+  }
 
-    &__text{
-        font-family: "Poppins";
-font-weight: 500;
-font-size: 16px;
-color: #706f6f;
-    }
+  &__text {
+    font-family: "Poppins";
+    font-weight: 500;
+    font-size: 16px;
+    color: #706f6f;
+  }
 
-    &__socials{
-        display: flex;
-        flex-direction: row;
-        gap: 23px;
-    }
+  &__socials {
+    display: flex;
+    flex-direction: row;
+    gap: 23px;
+  }
 
-    &__link{
-        background-color: #706f6f;
-        padding: 5px;
-        border-radius: 100px;
-        display: flex;
-        justify-content: center;
-        align-items: center;
+  &__link {
+    background-color: #706f6f;
+    padding: 5px;
+    border-radius: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition-property: background-color;
+    transition-duration: 300ms;
+    transition-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1);
+    &:hover{
+        background-color: #ff945f;
     }
+  }
 
-    &__icon{
-        width: 15px;
-        height: 15px;
-        fill: white;
-    }
+  &__icon {
+    width: 15px;
+    height: 15px;
+    fill: white;
+  }
 }

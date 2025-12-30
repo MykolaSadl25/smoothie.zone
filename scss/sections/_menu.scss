@@ -18,7 +18,6 @@
     margin-bottom: 113px;
   }
 
-
   &__btn {
     font-family: "Ubuntu";
     font-weight: 500;
@@ -29,36 +28,37 @@
     background-color: #fff;
     border: none;
     padding: 14px 88px;
+    transition-property: color, background-color;
+    transition-duration: 300ms;
+    transition-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1);
     &:hover {
       color: #fff;
       background-color: #397dc6;
     }
   }
 
-  &__items{
+  &__items {
     display: flex;
     gap: 20px;
     justify-content: center;
   }
-  
-  &__elem{
+
+  &__elem {
     display: flex;
     padding: 39px 21px;
     background-color: #ffffff;
     border-radius: 30px;
   }
 
-  &__wrapping{
+  &__wrapping {
     display: flex;
     flex-direction: column;
   }
 
   &__img {
-   width: 214px;
-height: 347px;
+    width: 214px;
+    height: 347px;
   }
-
-  
 
   &__heading {
     font-family: "Ubuntu";
@@ -67,7 +67,6 @@ height: 347px;
     text-transform: capitalize;
     color: #ff945f;
     margin-bottom: 44px;
-    
   }
 
   &__text {
@@ -80,7 +79,7 @@ height: 347px;
     margin-bottom: 130px;
   }
 
-  &__box{
+  &__box {
     display: flex;
     justify-content: space-between;
   }
@@ -92,7 +91,7 @@ height: 347px;
     color: #ff945f;
   }
 
-  &__plus{
+  &__plus {
     background-color: #397dc6;
     border-radius: 5px;
     width: 33px;

@@ -1,46 +1,53 @@
-.hero{
-    padding-top: 211px;
-    padding-bottom: 344px;
-    background-image: url(../images/hero-header-bcg.jpg);
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-position: center;
+.hero {
+  padding-top: 211px;
+  padding-bottom: 344px;
+  background-image: url(../images/hero-header-bcg.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
 
-    &>.container{
-  position: relative;
-}
-
-  &__title{
-    color: #FFF;
-font-family: Ubuntu;
-font-size: 64px;
-font-style: normal;
-font-weight: 500;
-line-height: normal;
+  & > .container {
+    position: relative;
   }
 
-  &__text{
-    color: #FFF;
-font-family: Poppins;
-font-size: 18px;
-font-style: normal;
-font-weight: 400;
-line-height: 24px; /* 133.333% */
-width: 679px;
-margin-top: 25px;
-margin-bottom: 55px;
+  &__title {
+    color: #fff;
+    font-family: Ubuntu;
+    font-size: 64px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
   }
 
-  &__btn{
-    color: #FFF;
-font-family: Poppins;
-font-size: 18px;
-font-style: normal;
-font-weight: 400;
-line-height: 24px; /* 133.333% */
-border-radius: 50px;
-background: #397DC6;
-padding: 7px 59px 16px 59px;
-border: none;
+  &__text {
+    color: #fff;
+    font-family: Poppins;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 24px; /* 133.333% */
+    width: 679px;
+    margin-top: 25px;
+    margin-bottom: 55px;
+  }
+
+  &__btn {
+    color: #fff;
+    font-family: Poppins;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 24px; /* 133.333% */
+    border-radius: 50px;
+    background: #397dc6;
+    padding: 7px 59px 16px 59px;
+    border: none;
+    transition-property: color, background-color;
+    transition-duration: 300ms;
+    transition-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1);
+    &:hover {
+      color: #397dc6;
+      background-color: #fff;
+    }
   }
 }
